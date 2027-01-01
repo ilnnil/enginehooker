@@ -1,0 +1,124 @@
+# Site table of the seam present/frame-generation: read only, nothing is patched.
+
+format = 1
+
+[image]
+blake3 = "b99f876b74d4a77f03af5f878223b27bd647b5c35a79d5decd9f716504239e93"
+sha256 = "e95020b2fa4a721db3df59fdecf75621730ac559d8835252f6c3b658d5a08993"
+size = 120181760
+
+[[site]]
+seam = "present/frame-generation"
+name = "camera_record"
+rva = 0x1f2dbb
+bytes = "4863054edf010a488d0de78d750a488d5c24204889da4869c030070000c5f828b408f0000000"
+blake3 = "309f62d26a3383a18845341ec1ac848b5f1b6c6bc742f0609bd77e7a82840635"
+kind = "patch"
+point = "patch"
+injection = "bytes"
+flags = ["whole-instructions"]
+
+[site.fields]
+form = "camera-record"
+index_rva = 0xa210d10
+table_rva = 0xa94bbb0
+record = 0x730
+camera_at = 0xc0
+perspective_at = 0x6d0
+
+[[site]]
+seam = "present/frame-generation"
+name = "drawing_index"
+rva = 0x2372330
+bytes = "8b05dee9e907c3"
+blake3 = "304e90592894f263d3cbec59c1882d74a09d01dbf75bd7a381ea6b39f071b79e"
+kind = "patch"
+point = "patch"
+injection = "bytes"
+flags = ["whole-instructions"]
+
+[site.fields]
+form = "drawing-index"
+index_rva = 0xa210d14
+
+[[site]]
+seam = "present/frame-generation"
+name = "thread_marks"
+rva = 0x3258f49
+bytes = "8b88d8120000f6c106"
+blake3 = "417d8c175fffa7a9cc9dd459846065a31b4315e4ed23df03143833c98f0b2293"
+kind = "patch"
+point = "patch"
+injection = "bytes"
+flags = ["whole-instructions"]
+
+[site.fields]
+form = "thread-marks"
+flags_at = 0x12d8
+mask = 0x6
+
+[[site]]
+seam = "present/frame-generation"
+name = "thread_choice"
+rva = 0x3258f70
+bytes = "b858000000f6c1207405b85c000000"
+blake3 = "956dd39661e88d9bb659a614d1915c6db64fecb433384e03037a3df5ea655728"
+kind = "patch"
+point = "patch"
+injection = "bytes"
+flags = ["whole-instructions"]
+
+[site.fields]
+form = "thread-choice"
+mask = 0x20
+first_at = 0x58
+drawing_at = 0x5c
+
+[[site]]
+seam = "present/frame-generation"
+name = "bars_shown"
+rva = 0x12a4600
+bytes = "803d9a64ad07017411"
+blake3 = "dbc4ca2061b2df39900c9edc955d843e557f3664eeec7eec031ddc6be82f8ee7"
+kind = "patch"
+point = "patch"
+injection = "bytes"
+flags = ["whole-instructions"]
+
+[site.fields]
+form = "bars-shown"
+flag_rva = 0x8d7aaa1
+
+[[site]]
+seam = "present/frame-generation"
+name = "bars_upright"
+rva = 0x12a4720
+bytes = "803d8663ad0701755bc5fa1035a727d204c5fa101d6b63ad07"
+blake3 = "4ff1d8cde83a33b5185435f85f34e4cdda3d3da42cabd98ef9417a376e225524"
+kind = "patch"
+point = "patch"
+injection = "bytes"
+flags = ["whole-instructions"]
+
+[site.fields]
+form = "bars-upright"
+flag_rva = 0x8d7aaad
+share_rva = 0x8d7aaa4
+share_at = 0x11
+
+[[site]]
+seam = "present/frame-generation"
+name = "bars_across"
+rva = 0x12a4784
+bytes = "803d2163ad07017524c5fa10151363ad07"
+blake3 = "b91d3ba87430ad60e704337214d4f3a0b9cf719803985d63766ce7b5628e5489"
+kind = "patch"
+point = "patch"
+injection = "bytes"
+flags = ["whole-instructions"]
+
+[site.fields]
+form = "bars-across"
+flag_rva = 0x8d7aaac
+share_rva = 0x8d7aaa8
+share_at = 0x9
