@@ -35,7 +35,7 @@ use crate::upscaling::Live;
 
 pub mod title_menu;
 mod pointer;
-pub use pointer::{opening, pad, pointer, press, release, revision, scene, wheel};
+pub use pointer::{opening, pad, pointer, press, release, revision, scene, toggle_menu_by_pad, wheel};
 
 /// Menu open or performance overlay on.
 static VISIBLE: AtomicBool = AtomicBool::new(false);

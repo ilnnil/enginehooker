@@ -162,6 +162,18 @@ pub fn wheel(notches: f32) {
     });
 }
 
+/// Toggles the F10 settings menu from a gamepad shortcut, keeping controller
+/// button prompts active from the first frame it opens. Returns whether the
+/// menu is now open.
+pub fn toggle_menu_by_pad() -> bool {
+    with(|hub| {
+        hub.menu.by_pad = true;
+        press_key(hub, crate::input::Key::F10);
+        hub.menu.open
+    })
+    .unwrap_or(false)
+}
+
 /// What the gamepads hold now, at `now` milliseconds: they steer the menu while
 /// it is open. Answers whether it is, and the title then sees no pad input.
 /// Closed: one atomic load.
